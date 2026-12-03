@@ -2,7 +2,7 @@
 
 ### 🚀 AI-Powered Collaborative Coding Platform
 
-**CodeCollabAI** is a full-stack collaborative development platform built with the **MERN stack**. It provides developers with a centralized workspace to create projects, write and manage code, collaborate in real time, and use AI-powered coding assistance.
+**CodeCollabAI** is a full-stack collaborative development platform built with the **MERN stack**, designed to help developers create projects, write and manage code, collaborate in real time, and leverage AI-powered coding assistance from a single workspace.
 
 ---
 
@@ -10,14 +10,14 @@
 
 <table>
 <tr>
-<td>🔐 <b>Authentication</b><br>Secure JWT-based registration & login</td>
-<td>💻 <b>Code Editor</b><br>Browser-based Monaco code editor</td>
-<td>🤖 <b>AI Assistance</b><br>AI-powered developer support</td>
+<td>🔐 <b>Authentication</b><br/>Secure JWT-based registration & login</td>
+<td>💻 <b>Code Editor</b><br/>Browser-based Monaco code editor</td>
+<td>🤖 <b>AI Assistance</b><br/>AI-powered developer support</td>
 </tr>
 <tr>
-<td>📁 <b>Project Management</b><br>Create and manage coding projects</td>
-<td>⚡ <b>Real-Time Collaboration</b><br>Socket.IO powered communication</td>
-<td>📊 <b>Dashboard</b><br>Developer-focused project overview</td>
+<td>📁 <b>Project Management</b><br/>Create and manage coding projects</td>
+<td>⚡ <b>Real-Time Collaboration</b><br/>Socket.IO powered communication</td>
+<td>📊 <b>Dashboard</b><br/>Developer-focused project overview</td>
 </tr>
 </table>
 
@@ -46,14 +46,14 @@
 
 * Monaco Editor integration
 * Browser-based coding environment
-* IDE-like coding experience
+* Code editing experience similar to modern IDEs
 * Multiple programming-language support through the editor
 
 ### 🤖 AI Coding Assistance
 
 * AI-powered coding support
 * Developer-focused assistance
-* Google Gemini API integration
+* Integration with Google Gemini API
 * AI interaction through backend APIs
 
 ### ⚡ Real-Time Features
@@ -75,7 +75,7 @@
 
 # 🛠️ Tech Stack
 
-### 🎨 Frontend
+## Frontend
 
 <p>
 <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
@@ -95,7 +95,7 @@
 * React Markdown
 * React Icons
 
-### ⚙️ Backend
+## Backend
 
 <p>
 <img src="https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
@@ -116,11 +116,11 @@
 * CORS
 * dotenv
 
-### 🤖 AI
+## AI
 
 * Google Gemini API
 
-### 🧰 Development Tools
+## Development Tools
 
 * Git
 * GitHub
@@ -137,7 +137,9 @@
 CodeCollabAI/
 │
 ├── client/
+│   │
 │   ├── public/
+│   │
 │   ├── src/
 │   │   ├── components/
 │   │   ├── context/
@@ -151,6 +153,7 @@ CodeCollabAI/
 │   └── vite.config.js
 │
 ├── server/
+│   │
 │   ├── config/
 │   ├── controllers/
 │   ├── middleware/
@@ -171,25 +174,25 @@ CodeCollabAI/
 # 🔄 Application Flow
 
 ```text
-                ┌──────────────────────┐
-                │     React Client     │
-                │      Vite App        │
-                └──────────┬───────────┘
-                           │
-                    Axios / Socket.IO
-                           │
-                           ▼
-                ┌──────────────────────┐
-                │    Express Server    │
-                │       Node.js        │
-                └───────┬───────┬──────┘
-                        │       │
-              ┌─────────┘       └─────────┐
-              ▼                           ▼
-      ┌────────────────┐         ┌────────────────┐
-      │  MongoDB Atlas │         │   Gemini API   │
-      │    Database    │         │ AI Assistance  │
-      └────────────────┘         └────────────────┘
+                 ┌──────────────────────┐
+                 │      React Client    │
+                 │       Vite App       │
+                 └──────────┬───────────┘
+                            │
+                     Axios / Socket.IO
+                            │
+                            ▼
+                 ┌──────────────────────┐
+                 │    Express Server    │
+                 │      Node.js         │
+                 └───────┬───────┬──────┘
+                         │       │
+              ┌──────────┘       └──────────┐
+              ▼                             ▼
+     ┌────────────────┐             ┌────────────────┐
+     │ MongoDB Atlas  │             │  Gemini API    │
+     │   Database     │             │ AI Assistance  │
+     └────────────────┘             └────────────────┘
 ```
 
 ---
@@ -261,7 +264,7 @@ VITE_API_URL=http://localhost:5000/api
 VITE_SOCKET_URL=http://localhost:5000
 ```
 
-> ⚠️ **Never upload `.env` files or API keys to GitHub.**
+> ⚠️ Never upload `.env` files or API keys to GitHub.
 
 ---
 
@@ -329,13 +332,9 @@ The backend is organized into modular API routes:
 
 ```text
 POST /api/auth/register
-
 POST /api/auth/login
-
 GET  /api/auth/me
-
 GET  /api/auth/profile
-
 PUT  /api/auth/profile
 ```
 
@@ -394,16 +393,7 @@ The architecture supports:
 
 # 📸 Screenshots
 
-Add screenshots of the application here.
-
-Recommended screenshots:
-
-1. Login / Register
-2. Dashboard
-3. Project Workspace
-4. Code Editor
-5. AI Assistant
-6. Profile Page
+Add your project screenshots here.
 
 Example:
 
@@ -414,6 +404,15 @@ Example:
 
 ![Login](screenshots/login.png)
 ```
+
+Recommended screenshots:
+
+1. Login/Register
+2. Dashboard
+3. Project workspace
+4. Code editor
+5. AI assistant
+6. Profile page
 
 ---
 
@@ -457,9 +456,7 @@ This project provided practical experience with:
 ### Slayxer
 
 🎓 BTech / IT & AI-ML Background
-
 💻 Full-Stack Developer
-
 🤖 AI/ML Enthusiast
 
 **GitHub:**
@@ -475,4 +472,4 @@ If you find this project interesting, consider giving the repository a ⭐ on Gi
 
 ## 📄 License
 
-This project is licensed under the **ISC License**.
+This project is licensed under the ISC License.
